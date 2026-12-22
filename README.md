@@ -1,134 +1,205 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:080D19,50:102B50,100:087EAD&text=RUCHIKA&fontColor=E5F4FF&fontSize=65&fontAlignY=42&desc=WELCOME%20TO%20MY%20DIGITAL%20UNIVERSE&descSize=13&descAlignY=62&animation=fadeIn" width="100%"/>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&height=240&color=0:050B18,50:102D59,100:00BFFF&text=RUCHIKA.EXE&fontColor=EAFBFF&fontSize=65&fontAlignY=42&desc=DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20PROBLEM%20SOLVER&descSize=13&descAlignY=62&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=240\&color=0:050B18,50:102D59,100:00BFFF\&text=RUCHIKA.EXE\&fontColor=EAFBFF\&fontSize=65\&fontAlignY=42\&desc=DEVELOPER%20%7C%20AI%20ENTHUSIAST%20%7C%20PROBLEM%20SOLVER\&descSize=13\&descAlignY=62\&animation=fadeIn)"/>
 
-### `> SYSTEM BOOTING... DEVELOPER FOUND_`
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Initializing+developer+profile...;Building+ideas+into+reality.;Debugging+is+my+cardio.;Welcome+to+my+digital+universe](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=16\&duration=2800\&pause=800\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Initializing+developer+profile...;Building+ideas+into+reality.;Debugging+is+my+cardio.;Welcome+to+my+digital+universe)." />
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=AI+Student+%7C+Developer+%7C+Problem+Solver;Turning+ideas+into+working+projects.;Debugging+today%2C+dominating+tomorrow.;Currently+building+my+next+big+thing..." alt="Typing SVG"/>
-</a>
+\<br/>
 
-<br/>
+\<img src="[https://img.shields.io/badge/SYSTEM-ONLINE-00D9FF?style=for-the-badge&logo=probot&logoColor=white](https://img.shields.io/badge/SYSTEM-ONLINE-00D9FF?style=for-the-badge\&logo=probot\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/LOCATION-INDIA-2563EB?style=for-the-badge](https://img.shields.io/badge/LOCATION-INDIA-2563EB?style=for-the-badge)"/>
+\<img src="[https://komarev.com/ghpvc/?username=Ruchika3015&style=for-the-badge&color=0891B2&label=PROFILE+VISITS](https://komarev.com/ghpvc/?username=Ruchika3015\&style=for-the-badge\&color=0891B2\&label=PROFILE+VISITS)"/>
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-38BDF8?style=for-the-badge&logo=statuspage&logoColor=white"/>
-<img src="https://img.shields.io/badge/LOCATION-INDIA-38BDF8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MODE-BUILDING-38BDF8?style=for-the-badge"/>
-
-</div>
+\</div>
 
 ---
 
-## `01 // IDENTITY.EXE`
+\<div align="center">
 
-```yaml
-name: Ruchika
-role: CSE (AI) Student
-university: G.L. Bajaj Institute of Technology & Management
+# ◈ 01 — ABOUT THE OPERATOR
 
-currently_learning:
-  - Data Structures & Algorithms
-  - Artificial Intelligence
-  - Web Development
-  - Object Oriented Programming
+*Not just another developer. Just another human trying to convince the compiler.*
 
-primary_language: C++
-interests:
-  - Problem Solving
-  - Building Projects
-  - Exploring AI
-  - Hackathons
+\</div>
 
-mission: "Learn. Build. Break. Debug. Repeat."
+```cpp
+class Developer {
+public:
+    string name = "Ruchika";
+    string degree = "B.Tech CSE (AI)";
+    string primaryLanguage = "C++";
+
+    vector<string> interests = {
+        "Problem Solving",
+        "Artificial Intelligence",
+        "Web Development",
+        "Hackathons"
+    };
+
+    string currentMission =
+        "Becoming a better software engineer";
+};
 ```
 
-> Not just writing code. Building the ability to turn ideas into reality.
+- 🎓 Pursuing B.Tech in Computer Science (AI).
+- 💻 Practising DSA and competitive programming.
+- 🧠 Exploring AI and software development.
+- 🚀 Building projects and participating in hackathons.
+- 🎯 Goal: Turn interesting ideas into impactful products.
 
-## `02 // TECH ARSENAL`
+---
 
-<div align="center">
+\<div align="center">
 
-**LANGUAGES**
+# ◈ 02 — TECH ARSENAL
 
-<img src="https://skillicons.dev/icons?i=cpp,python,html,css,js&theme=dark"/>
+`TOOLS INSTALLED // SKILLS EVOLVING`
 
-**TOOLS & TECHNOLOGIES**
+\<img src="[https://skillicons.dev/icons?i=cpp,python,html,css,js,react,nodejs,supabase,git,github,vscode&theme=dark&perline=6](https://skillicons.dev/icons?i=cpp,python,html,css,js,react,nodejs,supabase,git,github,vscode\&theme=dark\&perline=6)"/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,react,supabase&theme=dark"/>
+\</div>
 
-</div>
+---
 
-## `03 // ACTIVE MISSIONS`
+\<div align="center">
 
-<table>
-<tr>
-<td width="50%">
+# ◈ 03 — MISSION FILES
 
-### ◈ CampusVault
+`CLASSIFIED PROJECT DATABASE`
 
-A project from my development journey.
+\</div>
 
-**STATUS:** Development portfolio
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-</td>
-<td width="50%">
+### ◈ 001 / CampusVault
 
-### ◈ PratiGati
+A campus-focused project built to make student resources and campus-related tasks more accessible.
 
-Building solutions for practical campus needs.
+**STACK**
 
-**STATUS:** Project showcase
+`Web Development` `Supabase`
 
-</td>
-</tr>
-<tr>
-<td colspan="2">
+[Explore Project](#)
 
-### ◈ Smart India Hackathon — Attendance Portal
+\</td>
+\<td width="50%" valign="top">
 
-Worked on an attendance portal project as part of the SIH 2025 journey.
+### ◈ 002 / PratiGati
 
-**STATUS:** Hackathon experience
+A platform designed around practical campus needs and student-focused solutions.
 
-</td>
-</tr>
-</table>
+**STACK**
 
-## `04 // ACHIEVEMENT LOGS`
+`Web Development` `React`
 
-- 🏆 Hackathon participation and qualification experience.
-- 📜 Cisco / Palo Alto / Red Hat certifications.
-- 💻 Consistent competitive programming practice.
-- 🤝 Mentoring juniors and supporting their technical learning journey.
+[Live Deployment](https://prati-gati.vercel.app/)
 
-## `05 // GITHUB ACTIVITY`
+\</td>
+\</tr>
+\<tr>
+\<td colspan="2">
 
-<div align="center">
+### ◈ 003 / SIH — Attendance Portal
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ruchika3015&bg_color=080D19&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&custom_title=MISSION%20ACTIVITY%20LOG"/>
+Worked on an attendance portal project during Smart India Hackathon 2025, qualifying through the institute's internal selection round.
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ruchika3015&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1" height="165"/>
+**MISSION:** Build practical technology solutions.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ruchika3015&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D19&title_color=38BDF8&text_color=CBD5E1" height="165"/>
+\</td>
+\</tr>
+\</table>
 
-</div>
+---
 
-## `06 // CONNECT TO THE OPERATOR`
+\<div align="center">
 
-<div align="center">
+# ◈ 04 — CODING TERMINAL
 
-<a href="https://github.com/Ruchika3015">
-<img src="https://img.shields.io/badge/GitHub-080D19?style=for-the-badge&logo=github&logoColor=38BDF8"/>
-</a>
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-080D19?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
-</a>
+`COMPETITIVE PROGRAMMING // PROGRESS LOG`
 
-<br/><br/>
+\<a href="[https://leetcode.com/](https://leetcode.com/)">
+\<img src="[https://img.shields.io/badge/LeetCode-Problem%20Solver-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Problem%20Solver-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/>
+\</a>
+\<a href="[https://www.codechef.com/](https://www.codechef.com/)">
+\<img src="[https://img.shields.io/badge/CodeChef-Coder-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-Coder-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)"/>
+\</a>
+\<a href="[https://codeforces.com/](https://codeforces.com/)">
+\<img src="[https://img.shields.io/badge/Codeforces-Contender-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-Contender-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)"/>
+\</a>
 
-**Have an idea? Let's build something interesting.**
+\<br/>\<br/>
 
-`[ CONNECTION ESTABLISHED ✓ ]`
+\<img src="[https://leetcard.jacoblin.cool/Ruchika3015?theme=dark&font=JetBrains%20Mono&ext=heatmap](https://leetcard.jacoblin.cool/Ruchika3015?theme=dark\&font=JetBrains%20Mono\&ext=heatmap)" width="75%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087EAD,100:080D19&height=100&section=footer"/>
+\</div>
 
-</div>
+---
+
+\<div align="center">
+
+# ◈ 05 — ACHIEVEMENT DATABASE
+
+\</div>
+
+| Achievement                 | Status    |
+| :-------------------------- | :-------- |
+| Hackathon experience        | Completed |
+| SIH 2025 internal selection | Qualified |
+| Cisco certification         | Certified |
+| Palo Alto certification     | Certified |
+| Red Hat certification       | Certified |
+| Junior mentoring            | Completed |
+
+---
+
+\<div align="center">
+
+# ◈ 06 — GITHUB ACTIVITY
+
+`THE SYSTEM NEVER STOPS EVOLVING`
+
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Ruchika3015&bg_color=050B18&color=38BDF8&line=00BFFF&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPER%20ACTIVITY%20LOG](https://github-readme-activity-graph.vercel.app/graph?username=Ruchika3015\&bg_color=050B18\&color=38BDF8\&line=00BFFF\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=DEVELOPER%20ACTIVITY%20LOG)"/>
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=Ruchika3015&show_icons=true&theme=tokyonight&bg_color=050B18&title_color=38BDF8&icon_color=00BFFF&text_color=CBD5E1&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ruchika3015\&show_icons=true\&theme=tokyonight\&bg_color=050B18\&title_color=38BDF8\&icon_color=00BFFF\&text_color=CBD5E1\&hide_border=true)" height="165"/>
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ruchika3015&layout=compact&theme=tokyonight&bg_color=050B18&title_color=38BDF8&text_color=CBD5E1&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ruchika3015\&layout=compact\&theme=tokyonight\&bg_color=050B18\&title_color=38BDF8\&text_color=CBD5E1\&hide_border=true)" height="165"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+# ◈ 07 — CURRENTLY EXPLORING
+
+| Mission                      | Progress      |
+| :--------------------------- | :------------ |
+| Data Structures & Algorithms | `IN PROGRESS` |
+| Dynamic Programming          | `IN PROGRESS` |
+| Graph Algorithms             | `IN PROGRESS` |
+| Full Stack Development       | `IN PROGRESS` |
+| Artificial Intelligence      | `EXPLORING`   |
+
+\</div>
+
+---
+
+\<div align="center">
+
+# ◈ 08 — ESTABLISH CONNECTION
+
+**Have an interesting idea? Let's build something together.**
+
+\<a href="[https://github.com/Ruchika3015](https://github.com/Ruchika3015)"> \<img src="[https://img.shields.io/badge/GitHub-Profile-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8](https://img.shields.io/badge/GitHub-Profile-0B1220?style=for-the-badge\&logo=github\&logoColor=38BDF8)"/> \</a> \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8](https://img.shields.io/badge/LinkedIn-Connect-0B1220?style=for-the-badge\&logo=linkedin\&logoColor=38BDF8)"/> \</a>
+
+\<br/>\<br/>
+
+`> CONNECTION ESTABLISHED_`
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:102D59,100:050B18&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00BFFF,50:102D59,100:050B18\&height=120\&section=footer)"/>
+
+**Thanks for visiting my digital universe! 💙**
+
+\</div>
